@@ -1,4 +1,4 @@
-* CERTIFICATION FILE for etsauto 1.0.0
+* CERTIFICATION FILE for etsauto 1.0.2
 * (reference values computed with ets() of the R package forecast 9.0.2;
 *  relative tolerance 1e-4)
 version 16.0
